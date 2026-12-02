@@ -19,12 +19,12 @@
 
 ---
 
-### Data Advantage — 3/5
+### Data Advantage — 4/5
 *Proprietary signal that compounds with usage. What do you see that OpenAI doesn't?*
 
 **Score rationale:** TeddyAI has access to proprietary business knowledge, internal processes, employee feedback, and use-case adoption patterns. However, this data advantage is not yet fully compounded through systematic feedback loops, organizational memory, or continuous improvement based on usage.
 
-**Named attacker:** Glean — could replicate much of the contextual advantage by connecting enterprise data, knowledge, and workflows.
+**Named attacker:** Cohere (North) — its privately deployable enterprise AI platform could challe
 
 ---
 
