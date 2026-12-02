@@ -33,7 +33,7 @@
 
 **Score rationale:** TeddyAI's model-agnostic architecture reduces dependency on individual LLM providers and enables faster adaptation. However, major AI vendors could commoditize agent building, enterprise connectors, orchestration, and automation, weakening the justification for maintaining a proprietary platform.
 
-**Named attacker:** OpenAI — could commoditize TeddyAI's core capabilities through enterprise agents, connectors, and workflow automation.
+**Named attacker:** OpenAI/AWS Bedrock — could commoditize TeddyAI's core capabilities through enterprise agents, connectors, and workflow automation.
 
 ---
 
