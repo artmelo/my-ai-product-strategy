@@ -1,8 +1,8 @@
- The Prototype Bet
+# The Prototype Bet
 
 ## What I Built
 
-TeddyAI is a clickable enterprise agent workspace where a hiring manager can launch an agent that assembles a first-week onboarding plan from fictional People Ops, IT, and Learning records, shows its sources, and pauses for approval before simulated delivery.
+I built a clickable prototype of TeddyAI, an internal platform where teams can launch and customize agents, demonstrated through an onboarding agent that assembles a first-week plan and asks for approval before simulated delivery.
 
 ## Tool Used
 
@@ -10,20 +10,20 @@ I built the prototype with Codex and hosted it with ChatGPT Sites.
 
 ## Prototype Link
 
-[Open the TeddyAI prototype](https://teddyai-strategy-lab.alberta-moto-3746.chatgpt.site). The hosted demo requires owner sign-in.
+The demo opens without sign-in. Start with **Launch onboarding** to see the agent’s run and approval step, or open **App Builder** to customize an existing agent. [Open the TeddyAI prototype](https://teddyai-strategy-lab.alberta-moto-3746.chatgpt.site)
 
 ## AI Value Archetype
 
-**Orchestrator.** The agent coordinates a workflow across People Ops, IT, and Learning, turns their inputs into one plan with owners and deadlines, and gives the hiring manager the final decision on delivery. The App Builder lets teams reuse the workflow and tailor the delivery audience and local instructions.
+**Orchestrator.** The onboarding agent checks fictional People Ops, IT, and Learning records and turns them into a first-week plan for access, training, and manager follow-ups. The run shows which sources it used, who owns each task, and when it’s due. The hiring manager approves or declines delivery. In App Builder, teams can use the same workflow with a different audience or reviewer instructions.
 
 ## The Bet in One Sentence
 
-I’m building TeddyAI for hiring managers and People Ops teams to reduce the time they spend coordinating onboarding, starting with a workflow that already has repeatable playbooks and a clear point for human approval.
+I’m betting that hiring managers and People Ops teams can spend less time preparing first-week plans by using TeddyAI to pull together existing onboarding playbooks, check what each new hire needs, and bring the plan to a manager for approval.
 
 ## Kill Criteria
 
-In a pilot, I’d compare the agent-assisted and manual workflows across 10 representative onboarding scenarios, including different roles and work locations. I’d stop this version of the bet if any of these proposed thresholds are missed.
+I’d compare the manual and agent-assisted workflows across the same 10 onboarding scenarios, covering different roles and work locations. I’d stop this version of the bet if any of these conditions occur.
 
-- **Time saved.** Median time to produce a ready-to-send plan improves by less than 30%, including time spent reviewing and correcting the draft.
-- **Plan quality.** Fewer than 9 of 10 plans are ready for approval without material corrections to required access, training, owners, or deadlines.
-- **Approval control.** Any test run can send the plan without a recorded approval or after the reviewer declines it.
+- **Too little time saved.** The median time to prepare, review, and correct a plan is less than 30% lower with TeddyAI than with the manual process.
+- **Too much rework.** Fewer than 9 of 10 plans are ready for approval without a reviewer needing to correct required access, training, task owners, or due dates.
+- **Approval can be bypassed.** Any test run records a simulated delivery before approval or after a reviewer declines it.
