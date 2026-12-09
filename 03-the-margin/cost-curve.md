@@ -11,6 +11,25 @@
 | Human-in-the-loop | $1.50 | Allocated operational support, quality assurance and governance |
 | **Total AI COGS** | **$7.13** | **Estimated monthly cost per active user** |
 
+
+## Packaging Decision
+
+| Category | Feature | Rationale | Packaging |
+|----------|---------|-----------|-----------|
+| **Leader** | Enterprise AI Chat & Agent Builder | Core value proposition driving adoption and employee-led innovation. | Core platform |
+| **Filler** | M365 add-ins, image generation, memory, and productivity tools | Enhance everyday productivity, engagement, and retention. | Bundled |
+| **Killer** | Dedicated enterprise agents and high-consumption workflow automation | Deliver significant business value but require additional inference, integrations, engineering, and maintenance. | Usage-based add-on |
+
+**Killer usage** — Estimated below 30% of active users.
+
+**Packaging decision** — Bundle core capabilities and productivity
+features. Price dedicated enterprise agents and high-consumption
+workloads separately based on complexity and consumption.
+
+**70% rule** — Killer usage is expected to remain below 70%,
+supporting an add-on pricing model.
+
+
 ### Cost Assumptions
 
 - 200 requests per active user per month.
