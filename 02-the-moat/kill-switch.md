@@ -1,24 +1,49 @@
 # Kill Switch Audit
 
-**Product** — TeddyAI. The prototype uses simulated runs. The primary production model provider is unconfirmed.
+**Product** — TeddyAI, AMA's model-agnostic enterprise agentic
+AI platform, designed for expansion across CAA clubs.
 
 ## Vendor Dependency Assessment
 
 | Dimension | Current State | Risk | 48-Hour Action |
 |---|---|---|---|
-| **Provider** | Production usage and cost concentration unverified. | M | Identify the highest-spend provider and an approved fallback. |
-| **Abstraction** | Model portability is the design goal. Workflow and approval portability are untested. | M | Run onboarding on the fallback and verify permissions and approvals. |
-| **Routing** | Live failover is untested. | H | Test manual routing and rollback for onboarding. |
-| **Eval** | Ten matched onboarding cases are planned. No cross-provider baseline yet. | H | Run both providers on the same cases and compare quality and cost. |
+| Provider | Multiple LLM providers supported. Cost concentration unverified. | M | Identify highest-spend provider and approved alternatives. |
+| Abstraction | Model-agnostic architecture. End-to-end workflow portability requires validation. | M | Switch providers and verify workflows, permissions, and approvals. |
+| Routing | Multiple models available. Automated failover unverified. | M | Test fallback routing and rollback. |
+| Eval | Cross-provider evaluation baseline unverified. | H | Compare quality, latency, and cost across approved models. |
+| Infrastructure | AWS infrastructure dependency. | M | Assess critical service dependencies and recovery options. |
+| Club Independence | Independent data, users, and governance controls are the target operating model. | M | Validate isolated provider switching and recovery. |
 
 ## Portability Score
 
-**Partial.** A provider switch still needs an end-to-end test.
+**Strong at the model level; partial at the infrastructure level.**
+
+TeddyAI supports multiple model providers, reducing vendor lock-in.
+End-to-end workflow portability and club-level resilience require
+further validation.
 
 ## If the primary vendor doubles pricing tomorrow
 
-Measure cost per approved plan. Within 48 hours, shift onboarding to the approved fallback if at least 9 of 10 plans need no material edits and no run bypasses approval.
+Within 48 hours, evaluate approved alternative models against
+cost, quality, latency, and security requirements.
+
+Switch affected workloads if at least 9 of 10 test cases pass
+without material edits and all governance controls remain intact.
+
+Each club should be able to make this decision independently.
 
 ## If the primary vendor ships a competing product
 
-Test it on the same authorized sources and workflows. TeddyAI’s potential edge is embedded approvals and reviewer corrections that reduce repeat errors.
+Evaluate the competing product against the same business workflows,
+authorized data sources, governance requirements, and total cost
+of ownership.
+
+TeddyAI's competitive advantage is its CAA-specific expertise,
+reusable enterprise agents, independent governance, and established
+business integrations.
+
+## Strategic Principle
+
+AI models are replaceable components. Industry-specific workflows,
+organizational knowledge, governance, and cross-club innovation
+are the strategic assets.
