@@ -6,13 +6,17 @@ designed for expansion across CAA clubs and other enterprises.
 **Business model** — Internal value creation, enterprise licensing,
 and usage-based monetization.
 
+**Strategic objective** — Build a financially sustainable AI
+platform while preserving organizational independence, data
+sovereignty, and shared innovation.
+
 ## Packaging Decision
 
 | Category | Feature | Rationale | Packaging |
 |----------|---------|-----------|-----------|
 | Leader | Enterprise AI Chat & Agent Builder | Drives adoption and employee-led innovation. | Core platform |
-| Filler | M365 add-ins, image generation, memory, productivity tools | Increases engagement and everyday productivity. | Bundled |
-| Killer | Dedicated enterprise agents and high-consumption automation | High business value but higher operational and implementation costs. | Paid add-on |
+| Filler | M365 add-ins, image generation, memory, productivity tools | Increases engagement and retention. | Bundled |
+| Killer | Dedicated enterprise agents and high-consumption automation | High business value but higher delivery costs. | Paid add-on |
 
 **Killer usage** — Estimated below 30% of active users.
 
@@ -28,19 +32,21 @@ separate pricing rather than universal bundling.
 | Infrastructure | $2.00 | Hosting, orchestration, APIs and observability |
 | Data/storage | $0.75 | Documents, history, embeddings and retrieval |
 | Human-in-the-loop | $1.50 | Operational support, QA and governance |
-| **Total Baseline AI COGS** | **$7.13** | **Estimated cost per active user** |
+| **Total Baseline COGS** | **$7.13** | **Estimated monthly cost per active user** |
 
 ### Cost Assumptions
 
 - 200 requests per active user per month.
 - 2,000 input and 500 output tokens per request.
 - 70% lightweight / 30% advanced model usage.
+- Blended inference cost: $0.0144 per request.
+- Monthly inference cost: $2.88 per active user.
+- Other operating costs: $4.25 per active user.
 - All financial figures are in USD.
-- Costs are illustrative, pending production validation.
 - Dedicated enterprise agents are costed separately.
-- Product development and ongoing engineering are excluded.
-- Incremental customer support, isolated environments,
-  and contractual SLA costs require additional validation.
+- Product development, sales, and general administration are excluded.
+- Incremental customer support, isolated infrastructure,
+  and contractual SLA costs require validation.
 
 ## Cascading Strategy
 
@@ -58,9 +64,9 @@ models. Apply human review where required.
 with advanced-model-only usage, assuming direct routing
 without duplicate inference.
 
-**Vendor independence** — Each organization can configure
-approved models independently based on cost, quality,
-security, and governance requirements.
+**Vendor independence** — Each organization can independently
+configure approved models based on cost, quality, security,
+and governance requirements.
 
 ## Pricing Model
 
@@ -78,30 +84,66 @@ security, and governance requirements.
 ### Commercial Terms
 
 - Annual licensing agreements.
-- Monthly billing based on contracted licensed users.
-- Defined fair-use allowance for standard AI consumption.
+- Monthly billing per contracted licensed user.
+- Fair-use allowance for standard AI consumption.
 - Minimum annual commitment based on deployment costs.
-- Custom pricing for dedicated infrastructure requirements.
-- Separate pricing for enterprise integrations and automation.
+- Usage-based charges for consumption above contracted limits.
+- Separate pricing for dedicated infrastructure and integrations.
+- Periodic pricing reviews based on provider costs.
 
-Each organization retains independent ownership of its data,
-users, agents, permissions, and governance controls.
+Each organization retains independent ownership and control
+of its data, users, agents, permissions, and governance.
 
 ## Unit Economics
 
 | Metric | CAA Partner | External Enterprise |
 |--------|------------|---------------------|
 | Monthly revenue per user | $15.00 | $25.00 |
-| Baseline AI COGS | $7.13 | $7.13 |
-| Baseline gross profit | $7.87 | $17.87 |
+| Monthly baseline COGS | $7.13 | $7.13 |
+| Monthly baseline gross profit | $7.87 | $17.87 |
 | Illustrative gross margin | 52.5% | 71.5% |
 | Annual revenue per user | $180.00 | $300.00 |
 | Annual baseline COGS | $85.56 | $85.56 |
 | Annual baseline gross profit | $94.44 | $214.44 |
 
 Margins assume every licensed user is active and follows
-the baseline consumption model. Incremental customer-specific
-delivery costs may reduce actual margins.
+the baseline consumption model. Additional customer-specific
+delivery costs may reduce actual commercial margins.
+
+## Margin Stress Test
+
+| Scenario | Monthly COGS/User | CAA Partner Margin | External Enterprise Margin |
+|----------|-------------------|--------------------|----------------------------|
+| Baseline | $7.13 | 52.5% | 71.5% |
+| 2x usage volume | $10.01 | 33.3% | 60.0% |
+| 3x inference cost | $12.89 | 14.1% | 48.4% |
+| Combined shock (3x cost, 2x usage) | $21.53 | -43.5% | 13.9% |
+
+**Finding** — Both pricing tiers remain profitable under
+individual stress scenarios. CAA partner pricing becomes
+unprofitable under a combined cost and usage shock.
+
+**Break-even inference multiplier:**
+
+- CAA Partner — approximately 3.73x baseline inference spending.
+- External Enterprise — approximately 7.20x baseline inference spending.
+
+**Assumption** — Other operating costs remain constant at
+$4.25 per user/month. Actual stress costs may be higher.
+
+## Margin Protection Strategy
+
+| Guardrail | Proposed Threshold | Action |
+|-----------|-------------------|--------|
+| CAA partner gross margin | Below 40% | Review consumption, routing and pricing |
+| External enterprise gross margin | Below 60% | Optimize costs and commercial terms |
+| Monthly standard consumption | Above 200 requests/user equivalent | Review fair-use allowance and overage charges |
+| Provider pricing shock | 2x baseline inference price | Evaluate approved alternative providers |
+| Negative customer margin | Below 0% | Immediate commercial and operational review |
+
+**Decision** — Maintain preferential CAA pricing with
+consumption guardrails. Monetize high-consumption workloads
+separately and preserve model portability.
 
 ## Scale Scenario
 
@@ -114,11 +156,12 @@ Illustrative deployment of 1,000 licensed and active users.
 | Annual baseline COGS | $85,560 | $85,560 |
 | Annual baseline gross profit | $94,440 | $214,440 |
 
-Implementation fees and enterprise agent revenue are excluded.
+Implementation fees and dedicated enterprise agent revenue
+are excluded.
 
 ## Cost Curve Strategy
 
-Reduce marginal cost as adoption grows through:
+Reduce marginal costs and implementation effort through:
 
 - Intelligent model routing and prompt caching.
 - Reusable enterprise agents and integrations.
@@ -127,42 +170,48 @@ Reduce marginal cost as adoption grows through:
 - Automated evaluations and governance controls.
 - Approved cross-club learning without sharing proprietary data.
 
-Each additional organization should reduce the average
-implementation effort and improve the shared platform.
+Each additional organization should strengthen the shared
+platform while reducing average deployment effort.
 
 ## Economic Strategy
 
 **AMA** — Maximize internal business value and operational ROI.
 
-**CAA clubs** — Offer preferential pricing to accelerate adoption,
-share platform investment, and strengthen network effects.
+**CAA clubs** — Offer preferential pricing to accelerate
+adoption, share platform investment, and strengthen the
+domain context and network flywheels.
 
-**External enterprises** — Generate sustainable recurring revenue
-through licensing, implementation, and specialized AI solutions.
+**External enterprises** — Generate sustainable recurring
+revenue through licensing, implementation, and specialized
+AI solutions.
 
-The objective is to turn an internal AI capability into a
-financially sustainable enterprise platform without compromising
-data sovereignty or independent governance.
+The platform compounds value through shared capabilities,
+industry expertise, and reusable solutions rather than
+shared proprietary data.
 
 ## Success Metrics
 
-- Cost per monthly active user.
-- Cost per successful task and agent execution.
-- Gross margin by customer and workload.
-- Annual recurring revenue (ARR).
-- Deployment cost and time per organization.
-- Cross-club agent reuse rate.
-- Business value generated per dollar spent.
-- Quality maintained after model routing.
+| Dimension | Metric |
+|-----------|--------|
+| Profitability | Gross margin by customer and workload |
+| Growth | Annual recurring revenue (ARR) |
+| Efficiency | Cost per active user and successful task |
+| AI optimization | Lightweight model routing ratio |
+| Scalability | Deployment cost and time per organization |
+| Network effects | Cross-club agent reuse rate |
+| Business value | Value generated per dollar spent |
+| Reliability | Quality maintained across model providers |
 
 ## Sources
 
-- [Anthropic Model Pricing](https://claude.com/pricing)
+- [Anthropic Model Pricing](https://platform.claude.com/docs/en/about-claude/pricing)
 - [Microsoft Copilot Pricing](https://www.microsoft.com/en-us/copilot/pricing/business)
 - Internal AMA cost and usage data — pending validation.
+- Module 3 Margin Calculator — illustrative stress-test results.
 
 ## Confidence — Medium
 
-The pricing model is a strategic hypothesis. Actual COGS,
-customer willingness to pay, deployment costs, consumption
-patterns, and cross-club scalability require validation.
+Pricing, consumption, and cost assumptions remain strategic
+hypotheses. Fully loaded commercial COGS, willingness to pay,
+cross-club deployment economics, and margin resilience
+require validation through pilot deployments.
