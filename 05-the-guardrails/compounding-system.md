@@ -1,16 +1,22 @@
-# Compounding System Design
-
 ## Feedback Loops
 
 | Loop | Input | Output | Compounds? | Status |
 |------|-------|--------|-----------|--------|
-| Correction | User feedback and reviewer corrections | Improved rules and evaluation datasets | N | broken |
-| Domain Context | Business knowledge and validated workflows | Reusable domain-specific agents and capabilities | Y | active |
-| Network | Cross-club agent templates and implementation learnings | Shared capabilities and faster deployment | Y | missing |
+| Recursive Learning | User feedback and reviewer corrections | Improved rules and evaluation datasets | N | missing |
+| Cross-Domain Transfer | Business knowledge and validated workflows | Reusable domain-specific agents and capabilities | Y | active |
+| Network Intelligence | Cross-club agent templates and implementation learnings | Shared capabilities and faster deployment | Y | missing |
+| Cost & Performance Optimization | Model consumption, execution costs, latency, and evaluation results | Optimized model routing, lower cost per execution, and improved performance | Y | active |
 
-**Broken loop identified by partner:** Pending partner validation; reviewer corrections are not systematically reused.
+**Broken loop identified by partner:** Recursive Learning — user feedback and reviewer corrections are captured but do not systematically improve agent instructions or evaluation datasets.
+**Fix plan:** Establish a weekly AI CoE review process to convert validated corrections into updated agent instructions, business rules, and golden dataset entries.
 
-**Fix plan:** Capture, validate, and incorporate corrections into evaluation datasets and agent instructions.
+## Context Connectivity
+<!-- How does knowledge flow across teams and domains? Where does it silo? -->
+
+**How knowledge flows:** Enterprise connectors, shared agents, and reusable workflows enable knowledge transfer across business domains. Approved templates and non-sensitive learnings can be shared across CAA clubs.
+
+**Where it silos:** Reviewer corrections and workflow learnings remain within individual agents and teams. Cross-club knowledge sharing is not yet formalized, while proprietary data remains intentionally isolated within each organization.
+
 
 ## Context Connectivity
 
