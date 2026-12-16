@@ -48,14 +48,22 @@ applicable. Assess EU AI Act exposure before international expansion.
 ## Shadow AI Audit
 
 | Tool | Owner | Risk Level | Decision |
-|------|-------|-----------|----------|
-| TeddyAI | AI CoE | L | keep |
-| Public AI assistants | Employees | H | govern |
-| Unapproved AI browser extensions | Employees | H | kill |
+|------|-------|------------|----------|
+| ChatGPT | Individual employees | H | govern |
+| Microsoft Copilot | Employees / IT | M | govern |
+| Google Gemini | Individual employees | H | govern |
+| Claude | Individual employees | H | govern |
+| Perplexity | Individual employees | M | govern |
 
-**Total tools found:** Unverified; 3 illustrative tool categories.
+**Total tools found:** 5 potential alternatives; actual usage pending validation.
 
-**Tools after triage:** 2 proposed categories retained.
+**Tools after triage:** Retain approved enterprise versions.
+Restrict unauthorized personal accounts and redirect users to
+TeddyAI where equivalent capabilities exist.
 
-**Estimated hidden spend:** TBD, pending software inventory,
-expense review, and employee usage assessment.
+**Estimated hidden spend:** $1,000/month, assuming 50 employees
+with individual AI subscriptions averaging $20/month (USD).
+
+**Decision rationale:** Consolidate AI usage within TeddyAI to reduce
+duplicate spending, prevent unauthorized data exposure, and maintain
+centralized governance without limiting employee innovation.
