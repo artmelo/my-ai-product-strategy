@@ -64,13 +64,23 @@ execution and validation against production-like conditions.
 
 | Metric | Target | Measurement | Alert Threshold |
 |--------|--------|-------------|-----------------|
-| Accuracy | | | |
-| Hallucination rate | | | |
-| Latency (p95) | | | |
-| Drift velocity | | | |
+| Accuracy | ≥90% | Golden dataset pass rate | <90% |
+| Hallucination rate | ≤2% | Unsupported claims against approved sources | >2% |
+| Latency (p95) | ≤30 seconds | Application telemetry | >45 seconds |
+| Drift velocity | ≤5 percentage points/week | Weekly evaluation score comparison | >5 percentage points/week |
 
 ## HITL Architecture
-<!-- When does a human step in? What's the escalation path? -->
+
+- **Above 90% confidence:** Generate output with supporting evidence.
+- **50–90% confidence:** Request clarification or human review.
+- **Below 50% confidence:** Stop and escalate to the workflow owner.
+- **Mandatory approval:** Required for sensitive or consequential actions regardless of confidence.
+- **Correction loop:** Validated reviewer corrections feed into organization-specific evaluation datasets.
 
 ## Red-Team Findings
-*What failure mode did your partner find that you missed?*
+
+**Potential failure mode:** Employee permissions change during workflow execution, allowing the agent to act using outdated authorization.
+
+**Mitigation:** Revalidate permissions before every consequential action and block execution if authorization has changed.
+
+**Status:** Proposed finding pending partner validation.
