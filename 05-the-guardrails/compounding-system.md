@@ -18,14 +18,6 @@
 **Where it silos:** Reviewer corrections and workflow learnings remain within individual agents and teams. Cross-club knowledge sharing is not yet formalized, while proprietary data remains intentionally isolated within each organization.
 
 
-## Context Connectivity
-
-Enterprise connectors enable knowledge retrieval across authorized
-business domains. Approved agent templates, integration patterns,
-and non-sensitive learnings can be shared across CAA clubs.
-Proprietary data, users, permissions, and governance remain isolated
-within each organization.
-
 ## Governance Policy
 
 **Scope:** All personal and enterprise agents, models, connectors,
