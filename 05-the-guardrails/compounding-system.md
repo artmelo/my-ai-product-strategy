@@ -47,23 +47,61 @@ applicable. Assess EU AI Act exposure before international expansion.
 
 ## Shadow AI Audit
 
+## Shadow AI Audit
+
 | Tool | Owner | Risk Level | Decision |
 |------|-------|------------|----------|
-| ChatGPT | Individual employees | H | govern |
-| Microsoft Copilot | Employees / IT | M | govern |
-| Google Gemini | Individual employees | H | govern |
-| Claude | Individual employees | H | govern |
-| Perplexity | Individual employees | M | govern |
+| ChatGPT | Individual employees | H | Build |
+| Microsoft Copilot | Employees / IT | M | Partner |
+| Google Gemini | Individual employees | H | Ignore + Monitor |
+| Claude | Individual employees | H | Build |
+| Perplexity | Individual employees | M | Build |
 
-**Total tools found:** 5 potential alternatives; actual usage pending validation.
+**Total tools found:** 5 external AI tools.
 
-**Tools after triage:** Retain approved enterprise versions.
-Restrict unauthorized personal accounts and redirect users to
-TeddyAI where equivalent capabilities exist.
+**Tools after triage:** 3 build candidates, 1 partner candidate,
+and 1 ignore and monitor decision.
 
-**Estimated hidden spend:** $1,000/month, assuming 50 employees
-with individual AI subscriptions averaging $20/month (USD).
+**Estimated hidden spend:** $1,000/month ($12,000 annually).
 
-**Decision rationale:** Consolidate AI usage within TeddyAI to reduce
-duplicate spending, prevent unauthorized data exposure, and maintain
-centralized governance without limiting employee innovation.
+**Decision rationale:** Capability gaps are the dominant signal.
+Improve TeddyAI's native document analysis, advanced reasoning,
+and research capabilities with verifiable citations. Expand
+Microsoft 365 integrations through approved APIs and centralized
+governance. Allow approved external multimedia tools for
+non-sensitive content where internal development is not justified.
+
+Prioritize development by usage frequency and strategic relevance.
+Reassess external tool usage, spending, and security risks quarterly.
+
+All usage and spending estimates remain subject to internal validation.
+
+
+## Pattern Assessment
+- Workarounds found: 5
+- Build candidates: 3
+- Partner candidates: 1
+- Ignore decisions: 1
+- Adjacent spend: $1000/mo
+- Dominant signal: Capability gap
+
+## Action Plan
+### Build
+Improve TeddyAI's existing document analysis, advanced reasoning, and research capabilities with verifiable citations. Prioritize research accuracy first, followed by document analysis and complex reasoning based on employee demand.
+
+### Partner
+Expand existing Microsoft 365 add-ins and enterprise connectors through approved APIs, corporate authentication, permission-aware data access, and centralized governance.
+
+### Ignore + Monitor
+Allow approved external multimedia tools for non-sensitive content where specialized capabilities do not justify internal development. Reassess based on adoption, recurring costs, security risks, and employee demand.
+
+## Roadmap Brief
+Based on your audit: 5 user-side workarounds discovered.
+Decisions: 3 build · 1 partner · 1 ignore · 0 TBD.
+Estimated adjacent spend: $1000/mo across surveyed users.
+Dominant signal: Capability gap.
+
+Recommended next step: Capability gaps dominate, users want something your product does not do. Strongest near-term move is building one or two of these natively before a competitor does.
+
+Sequence the Build column by frequency × strategic relevance. Confirm Partner candidates with the external tools' partnership teams. Re-run this audit each quarter, workarounds shift fast.
+
