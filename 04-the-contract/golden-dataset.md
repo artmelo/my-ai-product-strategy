@@ -84,3 +84,15 @@ execution and validation against production-like conditions.
 **Mitigation:** Revalidate permissions before every consequential action and block execution if authorization has changed.
 
 **Status:** Proposed finding pending partner validation.
+
+
+## Evaluation Rules
+
+- Rule-based checks validate permissions, approval states,
+  execution logs, and data isolation.
+- LLM judges assess accuracy, completeness, and source grounding
+  against approved reference documents.
+- Combined checks must pass both evaluation methods.
+- Confidence thresholds must be calibrated against evaluation
+  results, not model self-assessment.
+- Any critical governance violation blocks release.
