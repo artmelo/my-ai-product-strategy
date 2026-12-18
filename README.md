@@ -7,8 +7,8 @@
 > enterprises.
 
 
-(pitch-deck) [https://artmelo.github.io/my-ai-product-strategy/board-pitch-deck.html]
-(Demo Mock Product) [https://teddyai-strategy-lab.alberta-moto-3746.chatgpt.site/]
+[pitch-deck](https://artmelo.github.io/my-ai-product-strategy/board-pitch-deck.html)
+[Demo Mock Product](https://teddyai-strategy-lab.alberta-moto-3746.chatgpt.site/)
 
 ---
 
