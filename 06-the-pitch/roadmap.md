@@ -43,7 +43,15 @@ Transform TeddyAI into a commercially sustainable enterprise AI platform that co
 
 **The ask:**
 
-Approve a funded 90-day commercialization discovery phase covering cross-club pilot preparation, deployment economics, governance validation, and willingness-to-pay testing.
+Approve a 90-day commercialization discovery initiative with
+dedicated Product, Engineering, Security, and Finance capacity.
+
+Deliverables: one committed CAA pilot partner, validated
+deployment economics, a governance readiness assessment,
+and tested commercial pricing.
+
+Proceed to commercialization only if quality, security,
+customer demand, and target margin requirements are met.
 
 ## M1 Baseline vs. Now
 *Your 3-sentence AI strategy from Module 1 vs. what you'd say now:*
