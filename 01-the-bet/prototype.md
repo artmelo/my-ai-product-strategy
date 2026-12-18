@@ -16,6 +16,13 @@ The demo opens without sign-in. Start with **Launch onboarding** to see the agen
 
 **Orchestrator.** The onboarding agent checks fictional People Ops, IT, and Learning records and turns them into a first-week plan for access, training, and manager follow-ups. The run shows which sources it used, who owns each task, and when it’s due. The hiring manager approves or declines delivery. In App Builder, teams can use the same workflow with a different audience or reviewer instructions.
 
+## Strategic Relevance
+
+Employee onboarding is the first repeatable workflow used to
+validate TeddyAI's cross-club deployment potential. Success
+demonstrates that industry-specific agents can be reused across
+organizations while preserving independent data and governance.
+
 ## The Bet in One Sentence
 
 I’m betting that hiring managers and People Ops teams can spend less time preparing first-week plans by using TeddyAI to pull together existing onboarding playbooks, check what each new hire needs, and bring the plan to a manager for approval.
