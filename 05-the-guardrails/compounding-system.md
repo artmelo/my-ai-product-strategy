@@ -105,3 +105,7 @@ Recommended next step: Capability gaps dominate, users want something your produ
 
 Sequence the Build column by frequency × strategic relevance. Confirm Partner candidates with the external tools' partnership teams. Re-run this audit each quarter, workarounds shift fast.
 
+**Governance ownership:** Each participating organization
+independently governs its data, users, agents, model providers,
+permissions, and risk acceptance. Shared platform capabilities
+do not imply shared access to proprietary data.
