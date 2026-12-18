@@ -53,6 +53,9 @@ and tested commercial pricing.
 Proceed to commercialization only if quality, security,
 customer demand, and target margin requirements are met.
 
+**North Star Metric:** Verified annualized business value
+generated per dollar of total platform investment.
+
 ## M1 Baseline vs. Now
 *Your 3-sentence AI strategy from Module 1 vs. what you'd say now:*
 
