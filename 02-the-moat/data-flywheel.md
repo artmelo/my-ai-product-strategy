@@ -51,3 +51,9 @@ solutions and a structured cross-club contribution model.
 **Fix** — Establish structured feedback mechanisms that
 convert validated corrections and user preferences into
 measurable improvements in agent performance.
+
+**Scoring basis** — Correction and Preference reflect current
+maturity. Domain Context and Network reflect strategic potential
+under the cross-club operating model.
+
+Cross-club network effects remain subject to production validation.
