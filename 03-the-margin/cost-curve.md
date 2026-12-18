@@ -215,3 +215,14 @@ Pricing, consumption, and cost assumptions remain strategic
 hypotheses. Fully loaded commercial COGS, willingness to pay,
 cross-club deployment economics, and margin resilience
 require validation through pilot deployments.
+
+## Commercial Viability Gate
+
+CAA partner pricing allows $1.87 in additional monthly delivery
+costs per user while maintaining a 40% gross margin.
+
+External enterprise pricing allows $2.87 while maintaining
+a 60% gross margin.
+
+Validate customer-specific infrastructure, support, security,
+and SLA costs before committing to commercial pricing.
